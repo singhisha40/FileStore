@@ -1,0 +1,22 @@
+{
+  "name": "filestore",
+  "version": "1.0.0",
+  "description": "works something like google drive",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/s3-request-presigner": "^3.600.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "uuid": "^9.0.1"
+  }
+}
+//--watch flag: restarts the server automatically whenever you save a file- no need to manually stop/start while developing
